@@ -1,4 +1,3 @@
-[![MCP Scorecard: 78/100](https://img.shields.io/badge/proofof.ai-78%2F100-5b21b6)](https://proofof.ai/scorecard/agent-audit-logger-mcp.html)
 
 # Agent Audit Logger MCP
 
@@ -83,7 +82,6 @@ MIT © [CSOAI-ORG](https://github.com/CSOAI-ORG)
 
 Full catalogue + Anthropic Registry verify links: [https://meok.ai](https://meok.ai)
 
-
 ## Protocol coverage + Universal PAYG
 
 This MCP is part of MEOK's 47-MCP fleet that bridges every active agent-interop protocol
@@ -112,12 +110,10 @@ buyers can deploy without vendor-lock-in objections.
 
 <!-- mcp-name: io.github.CSOAI-ORG/agent-audit-logger-mcp -->
 
-
 ## See also
 
 MEOK compliance MCP fleet:
 [`agent-incident-relay-mcp`](https://github.com/CSOAI-ORG/agent-incident-relay-mcp), [`meok-eu-ai-act-art-13-ifu-mcp`](https://github.com/CSOAI-ORG/meok-eu-ai-act-art-13-ifu-mcp)
-
 
 ## Configuration
 
